@@ -15,3 +15,6 @@ windows: { url: "https://example.com/HarryMC.zip", version: "1.0.0", size: "80 M
 Commit vào main, GitHub Pages tự cập nhật. Chỉ điền URL bộ cài đã xác minh (không phải link ZIP modpack hoặc APK unsigned). Không để token, access key hay URL ký tạm trong repo.
 
 Xem local: mở index.html trực tiếp, không cần npm.
+## Video hướng dẫn
+
+Sửa trực tiếp downloads.js, điền videoUrl cho từng nền tảng (windows, macos, android). Chỉ dùng URL HTTPS. Để chuỗi rỗng "" nếu chưa có video: nút tự ẩn. Không cần sửa HTML.

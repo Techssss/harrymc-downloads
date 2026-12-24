@@ -5,6 +5,9 @@ function safeURL(value){if(typeof value!=="string"||!value.trim())return null;tr
 let ready=0;
 for(const card of document.querySelectorAll(".platform-card")){
  const id=card.dataset.platform;const item=data[id]||{};
+ const video=card.querySelector(".video-guide");
+ const videoURL=safeURL(item.videoUrl);
+ if(video&&videoURL){video.href=videoURL;video.hidden=false;video.setAttribute("aria-label","Video hướng dẫn "+card.querySelector("h3").textContent);}
  const url=safeURL(item.url);
  const version=[item.version,item.size].filter(v=>typeof v==="string"&&v.trim()).join(" · ");
  card.querySelector(".version").textContent=version;
