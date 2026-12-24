@@ -2,38 +2,50 @@
 <html lang="vi">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#f4fafc">
+<meta name="theme-color" content="#ffffff">
 <meta name="description" content="Tải HarryMC Launcher — một launcher cho Cobblemon và Pixelmon trên Windows, macOS và Android.">
 <title>Tải HarryMC Launcher</title>
 <link rel="icon" href="assets/favicon.ico">
-<link rel="stylesheet" href="style.css">
-<script defer src="downloads.js"></script><script defer src="app.js"></script>
+<link rel="stylesheet" href="style-v3.css">
+<script defer src="downloads.js?v=3"></script><script defer src="app-v3.js"></script>
 </head>
 <body>
 <a class="skip" href="#downloads">Đến phần tải game</a>
 <header class="header"><div class="wrap nav">
-  <a class="brand" href="#" aria-label="HarryMC trang chủ"><img src="assets/harrymc-logo.png" alt="" width="40" height="40"><span>HarryMC</span></a>
-  <nav aria-label="Điều hướng"><a href="#downloads">Tải launcher</a><a href="#guide">Hướng dẫn</a><a href="#" id="discord-link" hidden>Discord ↗</a></nav>
+ <a class="brand" href="#" aria-label="HarryMC trang chủ"><img src="assets/harrymc-logo.png" alt="" width="36" height="36"><span>HarryMC</span></a>
+ <nav aria-label="Điều hướng"><a class="current" href="#downloads">Tải launcher</a><a href="#guide">Hướng dẫn</a><a href="#" id="discord-link" hidden>Discord ↗</a></nav>
 </div></header>
 <main class="wrap">
-  <section class="hero" aria-labelledby="hero-title">
-    <div class="hero-content">
-      <img class="hero-logo" src="assets/harrymc-logo.png" alt="Logo HarryMC" width="128" height="128">
-      <h1 id="hero-title">HarryMC Launcher</h1>
-      <p class="hero-desc">Một launcher, hai thế giới. Chọn game yêu thích ngay trong ứng dụng.</p>
-      <div class="game-tags" aria-label="Game có trong launcher"><span><i></i>Cobblemon</span><span><i></i>Pixelmon</span></div>
-      <a class="main-cta" href="#downloads">Tải launcher <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 4v12m-5-5 5 5 5-5M5 20h14" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-    </div>
-  </section>
-  <section id="downloads" class="downloads" aria-labelledby="download-title">
-    <div class="section-head"><div><h2 id="download-title">Chọn thiết bị của bạn</h2><p>Cùng một launcher, không cần tải riêng từng game.</p></div><span class="release-status" id="release-summary" role="status">Đang chuẩn bị bản tải</span></div>
-    <div id="platforms" class="platforms" aria-label="Các nền tảng hỗ trợ"></div>
-    <noscript><p class="notice">Bật JavaScript để hiển thị link tải launcher.</p></noscript>
-  </section>
-  <section class="guide" id="guide"><div class="guide-title"><h2>Bắt đầu chơi</h2><p>Chỉ cần tải launcher và làm theo hướng dẫn.</p></div>
-    <ol><li><span>1</span><div><h3>Tải launcher</h3><p>Chọn bản tương ứng với thiết bị đang sử dụng.</p></div></li><li><span>2</span><div><h3>Cài đặt và mở</h3><p>Giải nén hoặc cài ứng dụng theo hướng dẫn.</p></div></li><li><span>3</span><div><h3>Chọn game</h3><p>Chọn Cobblemon hoặc Pixelmon trong launcher, tải tài nguyên rồi bắt đầu chơi.</p></div></li></ol>
-  </section>
-  <section class="support" aria-label="Hỗ trợ"><div><h2>Cần hỗ trợ?</h2><p>Trên PC, sao chép báo cáo lỗi trong launcher để gửi cho đội hỗ trợ HarryMC.</p></div><a class="support-link" href="#" id="support-link" hidden>Discord hỗ trợ ↗</a></section>
+ <section class="hero" aria-labelledby="hero-title">
+  <img class="hero-logo" src="assets/harrymc-logo.png" alt="Logo HarryMC" width="110" height="110">
+  <h1 id="hero-title">HarryMC Launcher</h1>
+  <p>Chơi Cobblemon và Pixelmon trong cùng một launcher.</p>
+  <div class="game-tags" aria-label="Game có trong launcher"><span><i></i>Cobblemon</span><span><i></i>Pixelmon</span></div>
+ </section>
+ <section class="downloads" id="downloads" aria-labelledby="download-title">
+  <div class="section-head"><div><h2 id="download-title">Chọn thiết bị của bạn</h2><p>Tải launcher phù hợp với hệ điều hành.</p></div><span class="release-status" id="release-summary" role="status">Đang chuẩn bị bản tải</span></div>
+  <div id="platforms" class="platforms">
+   <article class="platform-card" data-platform="windows">
+    <div class="platform-top"><span class="platform-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3 4.5 11 3v8H3zm10-1.9 8-1.6v10h-8zM3 13h8v8L3 19.5zm10 0h8v10l-8-1.6z"/></svg></span><div><h3>Windows</h3><p>PC · 64-bit</p></div></div>
+    <div class="platform-meta"><span>.EXE / .ZIP</span><span class="version"></span></div>
+    <span class="download-button pending" aria-label="Windows: chưa có bản tải">Sắp có</span>
+   </article>
+   <article class="platform-card" data-platform="macos">
+    <div class="platform-top"><span class="platform-icon apple"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.7 12.2c0-2.2 1.6-3.1 1.7-3.2-1-1.5-2.5-1.7-3-1.7-1.3-.1-2.6.8-3.2.8-.7 0-1.7-.8-2.9-.8-1.6 0-3.1.9-3.9 2.3-1.7 2.9-.4 7.1 1.1 9.4.8 1.1 1.7 2.3 2.9 2.2 1.1 0 1.6-.7 3-.7s1.8.7 3 .7 2.1-1.1 2.9-2.2c.8-1.3 1.2-2.5 1.2-2.5-.1 0-2.8-1.1-2.8-4.3ZM15.5 5.8c.7-.9 1.1-2 .9-3.1-1 .1-2.2.7-2.9 1.5-.6.7-1.1 1.9-1 3 1.1.1 2.3-.6 3-1.4Z"/></svg></span><div><h3>macOS</h3><p>Máy Mac</p></div></div>
+    <div class="platform-meta"><span>.APP / .DMG</span><span class="version"></span></div>
+    <span class="download-button pending" aria-label="macOS: chưa có bản tải">Sắp có</span>
+   </article>
+   <article class="platform-card" data-platform="android">
+    <div class="platform-top"><span class="platform-icon android"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true"><path d="m7 7-2-3m12 3 2-3M3 18v-4a9 9 0 0 1 18 0v4H3Z" stroke-width="1.8" stroke-linecap="round"/><circle cx="8" cy="13" r="1" fill="currentColor" stroke="none"/><circle cx="16" cy="13" r="1" fill="currentColor" stroke="none"/></svg></span><div><h3>Android PE</h3><p>Android 10+ · ARM64</p></div></div>
+    <div class="platform-meta"><span>.APK</span><span class="version"></span></div>
+    <span class="download-button pending" aria-label="Android PE: chưa có bản tải">Sắp có</span>
+   </article>
+  </div>
+ </section>
+ <section class="guide" id="guide"><h2>Bắt đầu chơi</h2>
+  <ol><li><span>1</span><div><h3>Tải launcher</h3><p>Chọn đúng nền tảng của bạn.</p></div></li><li><span>2</span><div><h3>Cài đặt và mở</h3><p>Giải nén hoặc cài ứng dụng.</p></div></li><li><span>3</span><div><h3>Chọn game và chơi</h3><p>Tải tài nguyên Cobblemon hoặc Pixelmon trong launcher.</p></div></li></ol>
+ </section>
+ <section class="support" aria-label="Hỗ trợ"><div><h2>Cần hỗ trợ?</h2><p>Trên PC, sao chép báo cáo lỗi từ launcher để gửi cho đội hỗ trợ HarryMC.</p></div><a class="support-link" href="#" id="support-link" hidden>Discord hỗ trợ ↗</a></section>
 </main>
 <footer class="footer"><div class="wrap footer-inner"><a class="brand footer-brand" href="#"><img src="assets/harrymc-logo.png" alt="" width="28" height="28"><span>HarryMC</span></a><p>Trang tải launcher cộng đồng HarryMC. Không phải trang Minecraft chính thức.</p><a href="#">Về đầu trang ↑</a></div></footer>
 </body></html>
