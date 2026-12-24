@@ -3,7 +3,7 @@
 // version, size là tùy chọn, chỉ điền khi đã xác minh.
 window.HARRYMC_DOWNLOADS = {
   discord: "",
-  windows: { url: "", version: "", size: "" },
+  windows: { url: "https://s3.cloudfly.vn/pixelmon1/HarryMC.exe", version: "0.1.13-rc.6", size: "78.5 MiB" },
   macos:   { url: "", version: "", size: "" },
   android: { url: "", version: "", size: "" }
 };
