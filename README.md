@@ -1,30 +1,17 @@
 # HarryMC Downloads
 
-Trang tải tĩnh cho **Cobblemon** và **Pixelmon**, gồm Windows, macOS và Android PE. Không cần npm/build/backend.
+Trang tải **một launcher dùng chung Cobblemon và Pixelmon**. Ba bản Windows, macOS, Android PE. HTML/CSS/JS tĩnh, GitHub Pages.
 
-## Điền các link tải game
+## Điền link tải
 
-1. Mở file [`downloads.js`](downloads.js).
-2. Dán link HTTPS của file launcher đã phát hành vào `url` của từng game/nền tảng. Ví dụ minh họa:
+Mở [downloads.js](downloads.js), dán URL HTTPS của bộ cài chính thức vào `url` của nền tảng tương ứng. Ví dụ minh họa:
 
 ```js
-windows: {
-  url: "https://example.com/harrymc/windows/HarryMC.zip",
-  version: "1.0.0",
-  size: "80 MB"
-}
+windows: { url: "https://example.com/HarryMC.zip", version: "1.0.0", size: "80 MB" }
 ```
 
-3. `version` / `size` là tùy chọn, có thể để rỗng. Nút tự đổi từ “Sắp có” sang “Tải xuống” khi URL HTTPS hợp lệ. Nếu dùng chung launcher, điền cùng URL cho cả hai game.
-4. Dán URL Discord chính thức vào `discord` (không bắt buộc).
-5. Commit/push lên `main`. GitHub Pages sẽ cập nhật nếu đã được bật.
+`version` và `size` tùy chọn. URL trống hoặc không hợp lệ sẽ hiển thị Sắp có. Dán link Discord vào `discord` nếu muốn hiển thị hỗ trợ.
 
-**Không điền URL modpack vào nút tải launcher.** Modpack do launcher quản lý riêng. Chỉ dùng bộ cài đã được xác minh, không public bản QA/unsigned. Không đặt access key, token hoặc link ký tạm thời trong repo.
+Commit vào main, GitHub Pages tự cập nhật. Chỉ điền URL bộ cài đã xác minh (không phải link ZIP modpack hoặc APK unsigned). Không để token, access key hay URL ký tạm trong repo.
 
-## Xem local
-
-Mở `index.html` trực tiếp bằng trình duyệt. Không cần chạy localhost, cài thư viện hay mở dev server.
-
-## GitHub Pages
-
-Vào Settings > Pages > Deploy from a branch > main / (root), Save. GitHub Pages chỉ phục vụ HTML/CSS/JS và assets của trang. Bộ cài nằm trên CDN/host tải riêng.
+Xem local: mở index.html trực tiếp, không cần npm.
